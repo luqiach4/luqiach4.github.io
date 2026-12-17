@@ -1,0 +1,973 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗黑网站血腥_暗黑风格恐怖视觉设计_重口味氛围网站推荐</title>
+<meta name="description" content="暗黑网站血腥主题聚合页，专注暗黑风格血腥视觉设计、恐怖氛围网页特效与重口味题材内容解析，提供设计参考、案例点评与体验指南。">
+<meta name="keywords" content="暗黑网站血腥,暗黑风格网站,恐怖视觉设计,血腥特效,重口味氛围">
+<meta name="author" content="暗黑网站血腥">
+<meta name="theme-color" content="#0d0f14">
+<link rel="canonical" href="https://example.com/dark-blood-site/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="暗黑网站血腥_暗黑风格恐怖视觉设计_重口味氛围网站推荐">
+<meta property="og:description" content="暗黑网站血腥主题聚合页，专注暗黑风格血腥视觉设计、恐怖氛围网页特效与重口味题材内容解析。">
+<meta property="og:image" content="https://picsum.photos/seed/darkblood/1200/630">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "暗黑网站血腥",
+  "url": "https://example.com/dark-blood-site/",
+  "description": "暗黑网站血腥主题聚合页，专注暗黑风格血腥视觉设计、恐怖氛围网页特效与重口味题材内容解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "暗黑网站血腥",
+    "logo": "https://picsum.photos/seed/darkbloodlogo/200/200"
+  }
+}
+</script>
+<style>
+:root{
+  --bg:#0d0f14;
+  --bg-soft:#151821;
+  --panel:#1b1f2b;
+  --panel-2:#232838;
+  --line:#2e3446;
+  --text:#e6e8ee;
+  --muted:#9aa3b8;
+  --brand:#c8203a;
+  --brand-2:#8f1526;
+  --brand-soft:rgba(200,32,58,.14);
+  --accent:#e8546b;
+  --ok:#3fae7a;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(0,0,0,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:1rem;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.2rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:200;
+  background:rgba(13,15,20,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;height:68px}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.03em;white-space:nowrap}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:radial-gradient(circle at 32% 28%,var(--accent),var(--brand-2));
+  box-shadow:0 0 0 1px rgba(255,255,255,.08),0 6px 18px rgba(200,32,58,.45);
+  display:grid;place-items:center;font-size:1rem;color:#fff;
+}
+.logo span.txt{color:var(--text)}
+.nav{display:flex;gap:.2rem;margin-left:auto}
+.nav a{
+  padding:.5rem .85rem;border-radius:9px;font-size:.93rem;color:var(--muted);
+  transition:background .2s,color .2s;white-space:nowrap;
+}
+.nav a:hover{color:#fff;background:var(--panel)}
+.nav a.active{color:#fff;background:var(--brand-soft)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--panel);border:1px solid var(--line);
+  color:var(--text);border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;line-height:1;
+}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border:0;
+  padding:.55rem 1.05rem;border-radius:10px;font-size:.88rem;font-weight:600;
+  box-shadow:0 6px 16px rgba(200,32,58,.35);white-space:nowrap;
+  transition:transform .18s,box-shadow .18s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(200,32,58,.5)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:5.2rem 0 4.2rem;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(720px 380px at 12% 8%,rgba(200,32,58,.28),transparent 65%),
+    radial-gradient(620px 420px at 88% 82%,rgba(80,60,160,.22),transparent 68%);
+  pointer-events:none;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;opacity:.35;pointer-events:none;
+  background-image:repeating-linear-gradient(180deg,rgba(255,255,255,.035) 0 1px,transparent 1px 4px);
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;border:1px solid rgba(200,32,58,.4);
+  background:var(--brand-soft);padding:.32rem .8rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px var(--accent);animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.15rem);line-height:1.22;margin-bottom:1rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.28em;background:rgba(200,32,58,.28);z-index:-1}
+.hero p.lead{color:var(--muted);font-size:1.02rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:11px;
+  font-weight:600;font-size:.94rem;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 26px rgba(200,32,58,.4)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(200,32,58,.55)}
+.btn-ghost{background:var(--panel);border-color:var(--line);color:var(--text)}
+.btn-ghost:hover{background:var(--panel-2);border-color:var(--brand)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.4rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.6rem;color:#fff;letter-spacing:.02em}
+.hero-stats div span{font-size:.8rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:var(--shadow);border:1px solid var(--line);filter:saturate(.9) contrast(1.08)}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-14px;background:var(--panel);border:1px solid var(--line);
+  border-radius:14px;padding:.7rem 1rem;display:flex;align-items:center;gap:.7rem;box-shadow:var(--shadow);
+}
+.hero-badge b{color:var(--accent);font-size:1.1rem}
+.hero-badge small{color:var(--muted);font-size:.78rem;display:block}
+
+/* ---------- sections ---------- */
+section{padding:4.2rem 0}
+.section-head{max-width:62ch;margin-bottom:2.4rem}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem)}
+.section-head p{color:var(--muted);margin:0}
+.section-head .kicker{
+  display:inline-block;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand);font-weight:700;margin-bottom:.65rem;
+}
+.alt{background:linear-gradient(180deg,#101319,#0d0f14)}
+
+/* ---------- intro / feature cards ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:transform .25s,border-color .25s,box-shadow .25s;
+  position:relative;overflow:hidden;
+}
+.card::before{
+  content:"";position:absolute;top:0;left:0;width:100%;height:2px;
+  background:linear-gradient(90deg,var(--brand),transparent);opacity:0;transition:opacity .25s;
+}
+.card:hover{transform:translateY(-6px);border-color:rgba(200,32,58,.55);box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.card:hover::before{opacity:1}
+.card h3{font-size:1.08rem;margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.9rem;margin:0}
+.card-icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;margin-bottom:1rem;
+  background:var(--brand-soft);color:var(--accent);font-size:1.25rem;border:1px solid rgba(200,32,58,.35);
+}
+
+/* ---------- filter bar ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;margin-bottom:1.8rem;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  background:var(--panel-2);border:1px solid var(--line);color:var(--muted);
+  padding:.42rem .9rem;border-radius:999px;font-size:.83rem;transition:.2s;
+}
+.tag:hover{color:#fff;border-color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{position:relative;flex:1;min-width:220px;max-width:320px}
+.search-box input{
+  width:100%;background:var(--bg-soft);border:1px solid var(--line);color:var(--text);
+  padding:.6rem 1rem .6rem 2.3rem;border-radius:10px;font-size:.9rem;transition:.2s;
+}
+.search-box input::placeholder{color:#6f788e}
+.search-box input:focus{border-color:var(--brand);outline:none;background:#12161f}
+.search-box .ico{position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:#6f788e;font-size:.9rem}
+.search-hint{font-size:.82rem;color:var(--muted);margin:-1rem 0 1.4rem;min-height:1.2em}
+
+/* ---------- case grid ---------- */
+.case-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.case{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,border-color .25s,box-shadow .25s;
+}
+.case:hover{transform:translateY(-6px);border-color:rgba(200,32,58,.5);box-shadow:0 20px 42px rgba(0,0,0,.55)}
+.case-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0a0c11}
+.case-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;filter:saturate(.85) contrast(1.06)}
+.case:hover .case-media img{transform:scale(1.07)}
+.case-media .chip{
+  position:absolute;top:.75rem;left:.75rem;background:rgba(200,32,58,.92);color:#fff;
+  font-size:.72rem;padding:.22rem .65rem;border-radius:999px;font-weight:600;letter-spacing:.04em;
+}
+.case-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.case-body h3{font-size:1rem;margin-bottom:.45rem}
+.case-body p{font-size:.87rem;color:var(--muted);margin:0 0 1rem}
+.case-meta{display:flex;align-items:center;gap:1rem;margin-top:auto;font-size:.8rem;color:var(--muted);flex-wrap:wrap}
+.case-meta .spacer{flex:1}
+.icon-btn{
+  background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:9px;
+  padding:.3rem .62rem;font-size:.78rem;display:inline-flex;align-items:center;gap:.32rem;transition:.2s;
+}
+.icon-btn:hover{color:#fff;border-color:var(--brand);background:var(--brand-soft)}
+.icon-btn.liked{color:#fff;background:var(--brand);border-color:var(--brand)}
+.icon-btn.saved{color:var(--accent);border-color:var(--accent);background:var(--brand-soft)}
+.case.hidden{display:none}
+
+/* ---------- analysis split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.split-media img{border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow)}
+.check{display:grid;gap:.85rem;margin-top:1.3rem}
+.check li{
+  display:flex;gap:.75rem;align-items:flex-start;background:var(--panel);border:1px solid var(--line);
+  border-radius:11px;padding:.85rem 1rem;font-size:.9rem;color:var(--muted);
+}
+.check li b{color:var(--text);font-weight:600}
+.check li .dot{
+  flex:none;width:22px;height:22px;border-radius:7px;background:var(--brand-soft);color:var(--accent);
+  display:grid;place-items:center;font-size:.75rem;font-weight:700;border:1px solid rgba(200,32,58,.35);margin-top:1px;
+}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.3rem;
+  position:relative;transition:.25s;
+}
+.step:hover{border-color:rgba(200,32,58,.5);transform:translateY(-5px)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2rem;font-weight:800;color:rgba(200,32,58,.32);line-height:1;display:block;margin-bottom:.7rem;
+  letter-spacing:-.03em;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem}
+.step p{font-size:.86rem;color:var(--muted);margin:0}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.85rem;max-width:860px}
+.faq-item{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:rgba(200,32,58,.55)}
+.faq-q{
+  width:100%;background:transparent;border:0;color:var(--text);text-align:left;
+  padding:1.05rem 1.2rem;font-size:.96rem;font-weight:600;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq-q .plus{flex:none;color:var(--accent);font-size:1.15rem;transition:transform .25s;line-height:1}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .32s ease,padding .32s ease;color:var(--muted);font-size:.9rem}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.2rem 1.15rem}
+.faq-a p{margin:0}
+
+/* ---------- note / commentary ---------- */
+.note-win{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.note{
+  background:linear-gradient(180deg,var(--panel),#171b26);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.5rem;
+}
+.note .quote{font-size:2.2rem;line-height:1;color:rgba(200,32,58,.55);font-family:Georgia,serif}
+.note p{font-size:.9rem;color:var(--muted);margin:.6rem 0 1rem}
+.note .who{display:flex;align-items:center;gap:.7rem;font-size:.84rem}
+.avatar{
+  width:36px;height:36px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;font-size:.85rem;
+}
+.note .who b{display:block;color:var(--text);font-weight:600}
+
+/* ---------- CTA ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#1a0d14,#12141c 55%,#150f1a);
+  border:1px solid rgba(200,32,58,.35);border-radius:20px;padding:2.8rem 2.4rem;
+  display:grid;grid-template-columns:1.4fr auto;gap:2rem;align-items:center;position:relative;overflow:hidden;
+}
+.cta-band::after{
+  content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,32,58,.35),transparent 70%);
+}
+.cta-band h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin-bottom:.5rem}
+.cta-band p{color:var(--muted);margin:0;max-width:52ch}
+.cta-band .btn{position:relative;z-index:2}
+
+/* ---------- footer ---------- */
+.site-footer{border-top:1px solid var(--line);background:#0a0c11;padding:3.2rem 0 1.8rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.footer-grid h4{font-size:.92rem;margin-bottom:1rem;color:#fff}
+.footer-grid p,.footer-grid a{font-size:.87rem;color:var(--muted)}
+.footer-grid a{display:block;padding:.28rem 0;transition:color .2s}
+.footer-grid a:hover{color:var(--accent)}
+.footer-brand p{max-width:34ch;margin-top:.9rem}
+.footer-bottom{
+  margin-top:2.4rem;padding-top:1.4rem;border-top:1px solid var(--line);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#6f788e;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:12px;
+  background:var(--panel);border:1px solid var(--line);color:var(--text);font-size:1.1rem;
+  display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:.3s;z-index:150;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#f2f4f8;color:#12141c;padding:.7rem 1.3rem;border-radius:10px;font-size:.88rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.3s;z-index:400;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal-mask{
+  position:fixed;inset:0;background:rgba(5,7,11,.78);backdrop-filter:blur(4px);
+  display:grid;place-items:center;padding:1.2rem;z-index:500;opacity:0;pointer-events:none;transition:.25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:var(--panel);border:1px solid var(--line);border-radius:18px;max-width:480px;width:100%;
+  padding:1.9rem;box-shadow:0 30px 70px rgba(0,0,0,.7);transform:scale(.95);transition:.25s;
+  max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:scale(1)}
+.modal h3{font-size:1.15rem;margin-bottom:.7rem}
+.modal p{color:var(--muted);font-size:.9rem}
+.modal .close{
+  position:absolute;top:1rem;right:1rem;background:var(--panel-2);border:1px solid var(--line);
+  color:var(--muted);width:34px;height:34px;border-radius:9px;font-size:.95rem;
+}
+.modal-close-row{display:flex;justify-content:flex-end;gap:.7rem;margin-top:1.4rem}
+.field{margin-top:1rem}
+.field label{display:block;font-size:.82rem;color:var(--muted);margin-bottom:.4rem}
+.field input,.field textarea{
+  width:100%;background:var(--bg-soft);border:1px solid var(--line);color:var(--text);
+  border-radius:10px;padding:.65rem .9rem;font-size:.9rem;font-family:inherit;
+}
+.field input:focus,.field textarea:focus{border-color:var(--brand);outline:none}
+.rel-position{position:relative}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-visual{order:-1;max-width:640px}
+  .feature-grid,.case-grid,.note-win{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .cta-band{grid-template-columns:1fr;text-align:left}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.6rem}
+}
+@media (max-width:768px){
+  .header-inner{height:62px;gap:.8rem}
+  .nav-toggle{display:block}
+  .header-cta{display:none}
+  .nav{
+    position:absolute;left:0;right:0;top:62px;flex-direction:column;gap:0;
+    background:var(--bg-soft);border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;
+    transform:translateY(-120%);opacity:0;pointer-events:none;transition:.28s;max-height:80vh;overflow:auto;
+  }
+  .nav.open{transform:translateY(0);opacity:1;pointer-events:auto}
+  .nav a{padding:.7rem .6rem;border-radius:8px;font-size:.95rem}
+  .hero{padding:3.4rem 0 3rem}
+  .hero-stats{gap:1.3rem}
+  .feature-grid,.case-grid,.note-win,.steps{grid-template-columns:1fr}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:2rem 1.4rem}
+  section{padding:3.2rem 0}
+  .hero-badge{left:auto;right:.8rem;bottom:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="暗黑网站血腥 首页">
+      <span class="logo-mark" aria-hidden="true">血</span>
+      <span class="txt">暗黑网站血腥</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro" class="active">风格解析</a>
+      <a href="#cases">案例图鉴</a>
+      <a href="#craft">设计要点</a>
+      <a href="#flow">制作流程</a>
+      <a href="#faq">常见问答</a>
+      <a href="#cta">加入社群</a>
+    </nav>
+    <button class="header-cta" id="joinTop">获取灵感包</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>暗黑风格 · 血腥视觉 · 氛围营造</span>
+        <h1>暗黑网站血腥：把<em>惊悚氛围</em>做进网页的每一处细节</h1>
+        <p class="lead">暗黑网站血腥并非单纯堆砌红色与噪点，而是一套围绕色调、材质、动效与叙事节奏展开的视觉语言。这里汇集风格解析、案例图鉴与制作要点，帮助你理解血腥视觉如何在暗黑风格网页中保持克制、可信且耐看。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cases">浏览案例图鉴</a>
+          <a class="btn btn-ghost" href="#craft">查看设计要点</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36</strong><span>精选暗黑案例</span></div>
+          <div><strong>12</strong><span>视觉技法拆解</span></div>
+          <div><strong>4.8</strong><span>社区体验评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/darkblood-hero/900/680" alt="暗黑网站血腥风格页面主视觉，深色背景搭配暗红色雾气与裂纹纹理" width="900" height="680" loading="eager">
+        <div class="hero-badge">
+          <b>🔥</b>
+          <div>
+            <strong style="font-size:.88rem">本周热门</strong>
+            <small>血腥质感背景材质包</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Style Analysis</span>
+        <h2>暗黑网站血腥的视觉构成</h2>
+        <p>一个成熟的暗黑网站血腥项目，通常由底色层、质感层、强调层与动效层四部分叠加而成。它们共同决定页面是“压抑而精致”，还是“廉价而刺眼”。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◐</div>
+          <h3>底色层：低明度不等于纯黑</h3>
+          <p>纯黑背景会让血腥元素失去层次。更推荐使用带蓝紫倾向的深炭灰作为基底，再用暗红雾气做微弱提亮，让页面在暗黑网站血腥的整体基调下仍有呼吸感。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>质感层：裂纹与颗粒的节制使用</h3>
+          <p>血腥视觉的质感来源包括干涸裂纹、喷溅边缘与细密噪点。建议将质感限制在局部容器与图片蒙版中，避免整页铺满，否则会削弱信息可读性。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◈</div>
+          <h3>强调层：深红与冷白的对撞</h3>
+          <p>暗黑网站血腥的强调色宜取偏冷的深红，配合冷白色正文形成高对比。按钮、标签与关键数字使用同一强调色，能让视觉重心稳定下来。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◍</div>
+          <h3>动效层：缓慢、少量、可预期</h3>
+          <p>惊悚氛围依赖节奏而非速度。缓慢的雾气漂移、按钮悬停时的轻微上浮，比闪烁、抖动更能建立可信的暗黑网站血腥观感。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">⌗</div>
+          <h3>排版层：紧凑网格与留白平衡</h3>
+          <p>信息密度高的页面容易显得杂乱，可通过统一的圆角、一致的卡片内边距与明确的层级字阶，让血腥主题内容依然保持清爽的阅读路径。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◉</div>
+          <h3>叙事层：从悬念到释放的节奏</h3>
+          <p>把首屏当作悬念入口，中段用案例与图解逐步释放信息，末尾用互动与问答收束。这样的顺序让暗黑网站血腥主题具备完整浏览体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Case Gallery</span>
+        <h2>案例图鉴：不同场景下的血腥氛围</h2>
+        <p>以下案例覆盖游戏专题、影视宣发、播客封面与展览线上展厅等场景。可通过标签筛选或关键词搜索，快速定位符合需求的暗黑网站血腥参考。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="tags" id="tagBar" role="tablist" aria-label="案例标签筛选">
+          <button class="tag active" data-tag="all" role="tab" aria-selected="true">全部</button>
+          <button class="tag" data-tag="game" role="tab" aria-selected="false">游戏专题</button>
+          <button class="tag" data-tag="film" role="tab" aria-selected="false">影视宣发</button>
+          <button class="tag" data-tag="exhibit" role="tab" aria-selected="false">线上展厅</button>
+          <button class="tag" data-tag="podcast" role="tab" aria-selected="false">播客封面</button>
+        </div>
+        <div class="search-box">
+          <span class="ico" aria-hidden="true">⌕</span>
+          <label for="caseSearch" style="position:absolute;left:-9999px">搜索案例</label>
+          <input id="caseSearch" type="search" placeholder="搜索案例关键词，如“雾气”“裂纹”" autocomplete="off">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="case-grid" id="caseGrid">
+        <article class="case" data-tag="game" data-words="游戏 雾气 裂痕 暗红 悬疑 关卡">
+          <div class="case-media">
+            <img src="https://picsum.photos/seed/darkblood-case1/700/440" alt="暗黑网站血腥游戏专题页，暗红雾气覆盖关卡地图与裂痕纹理" width="700" height="440" loading="lazy">
+            <span class="chip">游戏专题</span>
+          </div>
+          <div class="case-body">
+            <h3>残响地图：关卡专题长页</h3>
+            <p>以裂纹地图为线索，章节逐屏推进；暗红雾气只出现在转场位置，保证关卡说明清晰可读。</p>
+            <div class="case-meta">
+              <span>阅读 2,140</span>
+              <span class="spacer"></span>
+              <button class="icon-btn like-btn" data-count="86" aria-label="点赞">♥ <span>86</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="film" data-words="影视 宣发 海报 血色 字体 冷白">
+          <div class="case-media">
+            <img src="https://picsum.photos/seed/darkblood-case2/700/440" alt="暗黑网站血腥影视宣发页面，冷白标题压在血色纹理背景之上" width="700" height="440" loading="lazy">
+            <span class="chip">影视宣发</span>
+          </div>
+          <div class="case-body">
+            <h3>夜航者：宣发落地页</h3>
+            <p>冷白主标题与深红底纹形成强对比，预告片弹层采用缓慢淡入，避免突然刺激的视觉跳跃。</p>
+            <div class="case-meta">
+              <span>阅读 1,780</span>
+              <span class="spacer"></span>
+              <button class="icon-btn like-btn" data-count="64" aria-label="点赞">♥ <span>64</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="exhibit" data-words="展厅 展览 灯光 网格 颗粒 空间">
+          <div class="case-media">
+            <img src="https://picsum.photos/seed/darkblood-case3/700/440" alt="暗黑网站血腥线上展厅页面，网格灯光与颗粒质感呈现空间纵深" width="700" height="440" loading="lazy">
+            <span class="chip">线上展厅</span>
+          </div>
+          <div class="case-body">
+            <h3>暗室编号七：线上展厅</h3>
+            <p>用网格灯光暗示空间纵深，颗粒质感只保留在画面边缘，让展品说明文字保持锐利。</p>
+            <div class="case-meta">
+              <span>阅读 1,320</span>
+              <span class="spacer"></span>
+              <button class="icon-btn like-btn" data-count="51" aria-label="点赞">♥ <span>51</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="podcast" data-words="播客 封面 音频 波形 深红">
+          <div class="case-media">
+            <img src="https://picsum.photos/seed/darkblood-case4/700/440" alt="暗黑网站血腥播客封面页面，深红波形图叠加在暗色背景上" width="700" height="440" loading="lazy">
+            <span class="chip">播客封面</span>
+          </div>
+          <div class="case-body">
+            <h3>深夜频率：播客专题</h3>
+            <p>音频波形作为装饰性动效，与节目列表并置；血腥元素被压缩在波形峰值处，保持整体安静。</p>
+            <div class="case-meta">
+              <span>阅读 990</span>
+              <span class="spacer"></span>
+              <button class="icon-btn like-btn" data-count="38" aria-label="点赞">♥ <span>38</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="game" data-words="游戏 怪物 图鉴 卡片 悬停">
+          <div class="case-media">
+            <img src="https://picsum.photos/seed/darkblood-case5/700/440" alt="暗黑网站血腥怪物图鉴卡片，悬停时暗红描边与阴影加深" width="700" height="440" loading="lazy">
+            <span class="chip">游戏专题</span>
+          </div>
+          <div class="case-body">
+            <h3>锈迹图鉴：怪物卡片集</h3>
+            <p>卡片悬停时描边转暗红、阴影加深，点击可展开设定文本，动效时长控制在 250 毫秒以内。</p>
+            <div class="case-meta">
+              <span>阅读 1,560</span>
+              <span class="spacer"></span>
+              <button class="icon-btn like-btn" data-count="73" aria-label="点赞">♥ <span>73</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-tag="film" data-words="影视 幕后 分镜 血迹 渐变">
+          <div class="case-media">
+            <img src="https://picsum.photos/seed/darkblood-case6/700/440" alt="暗黑网站血腥幕后分镜页面，血迹形状渐变与分镜缩略图并排" width="700" height="440" loading="lazy">
+            <span class="chip">影视宣发</span>
+          </div>
+          <div class="case-body">
+            <h3>幕后分镜：血迹渐变实验</h3>
+            <p>把血迹形状处理为半透明渐变层，与分镜缩略图并排展示，既不遮挡画面又能传达主题。</p>
+            <div class="case-meta">
+              <span>阅读 1,205</span>
+              <span class="spacer"></span>
+              <button class="icon-btn like-btn" data-count="45" aria-label="点赞">♥ <span>45</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://picsum.photos/seed/darkblood-craft/840/620" alt="暗黑网站血腥页面设计要点示意图，展示配色、层级与可读性关系" width="840" height="620" loading="lazy">
+      </div>
+      <div>
+        <div class="section-head" style="margin-bottom:1.2rem">
+          <span class="kicker">Design Craft</span>
+          <h2>让血腥氛围不牺牲可读性</h2>
+          <p>暗黑网站血腥最容易出问题的地方，是视觉浓度过高导致阅读困难。以下四个要点，是从大量案例中总结出的经验。</p>
+        </div>
+        <ul class="check">
+          <li><span class="dot">1</span><div><b>正文对比度优先</b>：正文与背景的亮度差保持在可读区间，血腥元素只作为装饰层存在，不参与信息传递。</div></li>
+          <li><span class="dot">2</span><div><b>强调色单一化</b>：深红只用于按钮、标签与关键数字，避免同屏出现多种高饱和红色造成视觉疲劳。</div></li>
+          <li><span class="dot">3</span><div><b>质感局部化</b>：裂纹与喷溅纹理限制在图片容器或首屏背景，内容区保持干净，降低认知负担。</div></li>
+          <li><span class="dot">4</span><div><b>动效可关闭</b>：尊重减少动态效果的系统偏好，为所有装饰性动画提供降级方案，这也是暗黑网站血腥项目是否专业的分水岭。</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Workflow</span>
+        <h2>从概念到上线的四步流程</h2>
+        <p>一个暗黑网站血腥项目通常需要经历氛围定调、素材准备、结构搭建与体验校验四个阶段，每个阶段都有明确的验收标准。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>氛围定调</h3>
+          <p>确定主色、辅助色与中性色，画出首屏情绪板，明确血腥视觉的浓度上限，避免后期反复调整。</p>
+        </article>
+        <article class="step">
+          <h3>素材准备</h3>
+          <p>准备裂纹、喷溅、雾气等透明材质文件，控制体积与分辨率，保证暗黑网站血腥页面在移动端也能快速加载。</p>
+        </article>
+        <article class="step">
+          <h3>结构搭建</h3>
+          <p>采用语义化标签构建层级，确保标题顺序自然、锚点导航可用，让内容在无样式状态下依然可读。</p>
+        </article>
+        <article class="step">
+          <h3>体验校验</h3>
+          <p>在多种屏幕尺寸下检查对比度、焦点可见性与交互反馈，确认血腥氛围不会干扰核心信息的获取。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2>社区创作者的声音</h2>
+        <p>来自视觉设计、前端与内容策划领域的三位创作者，分享他们对暗黑网站血腥题材的实践体会。</p>
+      </div>
+      <div class="note-win">
+        <article class="note">
+          <div class="quote" aria-hidden="true">“</div>
+          <p>血腥元素最怕过量。我会先把页面做成完整的深色体系，再在三个位置放入暗红强调，其余交给留白和字重变化。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">林</span><span><b>林砚</b>视觉设计师</span></div>
+        </article>
+        <article class="note">
+          <div class="quote" aria-hidden="true">“</div>
+          <p>暗黑网站血腥的动效要像呼吸一样慢。把动画时长拉长，反而更能营造压迫感，用户的注意力也更容易集中在内容上。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">周</span><span><b>周屿</b>前端开发者</span></div>
+        </article>
+        <article class="note">
+          <div class="quote" aria-hidden="true">“</div>
+          <p>恐怖题材的页面也需要清晰的信息结构。标题、摘要、标签、正文各司其职，氛围才有落脚点，而不是一团模糊的暗色。</p>
+          <div class="who"><span class="avatar" aria-hidden="true">沈</span><span><b>沈迟</b>内容策划</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于暗黑网站血腥的常见问答</h2>
+        <p>点击问题即可展开答案，内容涵盖配色、动效、加载性能与合规性等常见疑问。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暗黑网站血腥风格一定要用纯黑背景吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不一定。纯黑会让血腥元素缺乏层次，也容易让文字阅读产生眩光感。更稳妥的做法是使用带冷色倾向的深炭灰作为底色，再用暗红雾气与细微纹理分层，让页面在暗黑网站血腥的整体气质下保持通透。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">血腥视觉元素如何避免影响正文可读性？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>把血腥元素限制在装饰层：首屏背景、卡片图片蒙版、分隔线等位置。内容区保持干净底色，正文使用冷白或浅灰，并确保与背景有足够对比度。夸张的裂纹、喷溅纹理不要铺满整个页面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这类页面需要准备哪些素材？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通常包括透明背景的雾气与喷溅材质、可控透明度的裂纹叠加层、若干组深色主图，以及一套统一的强调色。素材建议压缩后再使用，并为图片设置明确的宽高属性，减少布局偏移。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">动效过多会不会影响加载和体验？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。建议只保留少量装饰性动效，例如雾气漂移、卡片悬停与对话框淡入，时长控制在数百毫秒内，并遵循系统减少动态效果的偏好。暗黑网站血腥的氛围来自节奏感，而不是动画数量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何让血腥主题页面在移动端依然好用？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>采用移动优先的响应式布局，使用媒体查询在关键断点调整栅格列数；导航折叠为可展开菜单；图片设置最大宽度与自适应高度；按钮与标签保证可点击尺寸，避免在窄屏上出现横向溢出。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>加入暗黑网站血腥灵感社群</h2>
+          <p>每周推送一组暗黑风格与血腥视觉的新案例、材质素材与动效思路，帮助你把氛围落地为可上线的页面。</p>
+        </div>
+        <button class="btn btn-primary" id="joinOpen">立即加入</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>暗黑网站血腥</h4>
+        <p>聚焦暗黑风格与血腥视觉的网页设计实践，提供风格解析、案例图鉴与制作要点，让惊悚氛围服务于内容表达。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <a href="#intro">风格解析</a>
+        <a href="#cases">案例图鉴</a>
+        <a href="#craft">设计要点</a>
+        <a href="#flow">制作流程</a>
+      </div>
+      <div>
+        <h4>互动</h4>
+        <a href="#faq">常见问答</a>
+        <a href="#voices">创作者声音</a>
+        <a href="#cta">加入社群</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="#top">返回顶部</a>
+        <a href="#cases">标签筛选</a>
+        <a href="#craft">可读性规范</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 暗黑网站血腥 · 视觉设计内容聚合</span>
+      <span>页面内容用于风格参考与设计交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" aria-hidden="true">
+  <div class="modal rel-position" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">加入暗黑网站血腥灵感社群</h3>
+    <p>填写邮箱即可获取每周灵感包，内容包含案例拆解、材质素材与动效思路，不提供无关推广。</p>
+    <form id="joinForm">
+      <div class="field">
+        <label for="joinEmail">邮箱地址</label>
+        <input id="joinEmail" type="email" placeholder="name@example.com" required>
+      </div>
+      <div class="modal-close-row">
+        <button type="button" class="btn btn-ghost" id="modalCancel">稍后再说</button>
+        <button type="submit" class="btn btn-primary">确认加入</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 140, current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var tagBar = document.getElementById('tagBar');
+  var caseGrid = document.getElementById('caseGrid');
+  var cases = Array.prototype.slice.call(caseGrid.querySelectorAll('.case'));
+  var searchInput = document.getElementById('caseSearch');
+  var searchHint = document.getElementById('searchHint');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cases.forEach(function(c){
+      var tagOk = activeTag === 'all' || c.dataset.tag === activeTag;
+      var text = (c.textContent + ' ' + c.dataset.words).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      c.classList.toggle('hidden', !ok);
+      if(ok) shown++;
+    });
+    if(kw){
+      searchHint.textContent = shown > 0
+        ? '已找到 ' + shown + ' 个与“' + searchInput.value.trim() + '”相关的案例。'
+        : '没有找到匹配的案例，可尝试“雾气”“裂纹”等关键词。';
+    } else {
+      searchHint.textContent = '';
+    }
+  }
+
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    tagBar.querySelectorAll('.tag').forEach(function(b){
+      b.classList.remove('active');
+      b.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-selected','true');
+    activeTag = btn.dataset.tag;
+    applyFilter();
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* 点赞 + 收藏 */
+  caseGrid.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var span = like.querySelector('span');
+      var base = parseInt(like.dataset.count, 10);
+      var liked = like.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞这个案例' : '已取消点赞');
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var saved = save.classList.toggle('saved');
+      save.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    faqList.querySelectorAll('.faq-item').forEach(function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var joinForm = document.getElementById('joinForm');
+  function openModal(t){
+    if(t) document.getElementById('modalTitle').textContent = t;
+    mask.classList.add('show');
+    mask.setAttribute('aria-hidden','false');
+    setTimeout(function(){ document.getElementById('joinEmail').focus(); }, 220);
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    mask.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('joinTop').addEventListener('click', function(){ openModal('获取暗黑网站血腥灵感包'); });
+  document.getElementById('joinOpen').addEventListener('click', function(){ openModal('加入暗黑网站血腥灵感社群'); });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    joinForm.reset();
+    showToast('加入成功，灵感包将发送至你的邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 滚动事件 */
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){
+      toTop.classList.toggle('show', window.scrollY > 520);
+      syncNav();
+      ticking = false;
+    });
+  }, { passive: true });
+
+  syncNav();
+  applyFilter();
+})();
+</script>
+</body>
+          </html>
